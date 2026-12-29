@@ -1,0 +1,13 @@
+AWS resource comparison
+Account: 637770618753
+Current snapshot: 20260811_081621
+Previous snapshot: 20260811_081306
+
+EC2 instances             Added: 0     Removed: 0     Changed: 0    
+ECS clusters              Added: 0     Removed: 0     Changed: 0    
+ECS services              Added: 0     Removed: 0     Changed: 0    
+ECS tasks                 Added: 0     Removed: 0     Changed: 0    
+EKS clusters              Added: 0     Removed: 0     Changed: 0    
+EKS node groups           Added: 0     Removed: 0     Changed: 0    
+Kubernetes pods           Added: 0     Removed: 0     Changed: 0    
+Kubernetes containers     Added: 0     Removed: 0     Changed: 0    

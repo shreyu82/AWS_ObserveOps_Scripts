@@ -1,0 +1,125 @@
+﻿monitor_id,monitor_name,monitor_type,environment,tags,alert_emails,alert_recovery_emails,priority,no_data,jira_webhook_configured
+19056780,[RC - Production] CPU Load is high on  {{pod_name.name}} in Namespace: {{kube_namespace.name}} on Clustername : {{kube_cluster_name.name}},query alert,production,environment:production,,,P1,Yes,Yes
+111902300,[AWS] Increased Cost on {{functionname.name}} in {{region.name}} for {{aws_account.name}},query alert,production,environment:production;environment:staging;environment:develop;Feature: AWS,,,P4,No,Yes
+114249417,[RC - Staging] System Memory in use (%) is high on {{pod_name.name}} in Namespace: {{kube_namespace.name}} on Clustername : {{kube_cluster_name.name}},query alert,staging,environment:staging,,,P2,Yes,Yes
+114251940,[RC - Production] System Memory is high on DB {{pod_name.name}} in Namespace: {{kube_namespace.name}} on {{kube_cluster_name}},query alert,production,environment:production,,,P1,Yes,Yes
+114565255,[RC - Production] System Memory in use (%) is high on {{pod_name.name}} in Namespace: {{kube_namespace.name}} on Clustername : {{kube_cluster_name.name}},query alert,production,environment:production,,,P1,Yes,Yes
+116642899,[RC - Production] Disk Usage High on {{pod_name.name}} in Namespace: {{kube_namespace.name}} on Clustername : {{kube_cluster_name.name}},query alert,production,environment:production,,,P1,Yes,Yes
+116652601,[RC - Staging] CPU Load is high on  {{pod_name.name}} in Namespace: {{kube_namespace.name}} on Clustername : {{kube_cluster_name.name}},query alert,staging,environment:staging,,,P2,Yes,Yes
+116653707,[RC - Staging] Disk Usage High on {{pod_name.name}} in Namespace: {{kube_namespace.name}} on Clustername : {{kube_cluster_name.name}},query alert,staging,environment:staging,,,P2,Yes,Yes
+130391361,[ClearBlade] HTTP Count Failure increased on Production,query alert,production,environment:production;Feature: ClearBlade,,,P1,Yes,Yes
+150583954,[ClearBlade] Stream Service Failing for {{environment.name}} and {{system_key.name}},query alert,staging,environment:staging;Feature: ClearBlade,,,P3,Yes,Yes
+154272627,[SLO] DNS query decreasing,query alert,production,Feature: RC;environment:production,,,P1,No,Yes
+154670855,[Jenkins] System Disk Usage High on {{host.name}},query alert,production,environment:production,,,P2,Yes,Yes
+154680836,[Jenkins] System Memory is running low on Jenkins Host {{host.name}},query alert,production,environment:production,,,P2,Yes,Yes
+154682811,[Jenkins] Disk space is low on Jenkins Instance {{host.name}},query alert,production,environment:production,,,P2,Yes,Yes
+155404322,AWS | Cost Increase on {{billingaccountname.name}},cost alert,,Feature: AWS,,,P3,No,Yes
+156094028,[RC - Production] - HAProxy Persistent MQTT Connection Droped in Sum Across Nodes,query alert,production,environment:production;Feature: ClearBlade,RheemConnectNocAlerts@Rheem.com,RheemConnectNocAlerts@Rheem.com,P1,Yes,Yes
+156191270,[RC - Production] - MQTT Active Connected Devices Dropped in Sum Across Nodes,query alert,production,environment:production,RheemConnectNocAlerts@Rheem.com,RheemConnectNocAlerts@Rheem.com,P1,Yes,Yes
+157942222,Twilio | Cost increase on 160$ per/day.,cost alert,,Feature: Twilio,,,P1,No,Yes
+158635356,AWS | Cost Increase on AWS account (johnprheem),cost alert,,Cost_Johnprheem,,,P2,No,Yes
+159978363,[ClearBlade] Stream service failing for {{environment.name}}  and {{system_key.name}},query alert,production,environment:production,,,P1,No,Yes
+161940898,Certificate To Be Expired [*.rheemCONNECT.com ],query alert,,account_id:637770618753;certificatearn:arn:aws:acm:us-east-2:637770618753:certificate/b9751704-575e-4627-be3a-317c9667e400,,,P1,Yes,Yes
+161941166,Certificate To Be Expired [*.rheemcert.com ],query alert,,account_id:637770618753;certificatearn:arn:aws:acm:us-east-2:637770618753:certificate/79a0d6a6-2a49-4ae1-b6d1-06c6abd5e543,garvish.raval@rheem.com;shreyansh.gandhi.ctr@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@Rheem.com;jonah.harkema@rheem.com,garvish.raval@rheem.com;shreyansh.gandhi.ctr@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@Rheem.com;jonah.harkema@rheem.com,P1,No,No
+164366391,[RC - Production] The pod {{pod_name.name}} in namespace {{kube_namespace.name}} has restarted!,query alert,production,environment:production,,,P1,Yes,Yes
+164813116,AWS | Cost Increase on AWS account (RheemConnect Core Account),cost alert,,Cost_Johnprheem,,,P2,No,Yes
+164821070,[RC - Staging] - The pod {{pod_name.name}} in namespace {{kube_namespace.name]}} has restarted!,query alert,staging,environment:staging,,,P2,Yes,Yes
+169530100,[RC] RC Connected Devices,query alert,production,stage:production;environment:production,,,P1,No,Yes
+169636358,CB Connected MQTT App Users,query alert,production,environment:production,,,P1,Yes,Yes
+171311258,[AWS_Lambda] Timeout Breach Detected for {{functionname.name}} in {{region.name}} on ECONET Account.,query alert,staging,environment:staging;Feature: AWS,,,P3,No,Yes
+171541969,[AWS_Lambda] Timeout Breach Detected for {{functionname.name}} in Production on ECONET Account.,query alert,production,Feature: AWS;environment:production,,,P2,No,Yes
+175266101,[AWS_EC2] CPU utilization high {{host.name}},query alert,production,environment:production;team:noc-alert;team:noc-l2/l3,,,P2,Yes,Yes
+175357988,[AWS_Lambda] Throttled Executions Detected for {{functionname.name}} in Production on ECONET Account.,query alert,production,Feature: AWS;environment:production;team:noc-alert;team:noc-l2/l3,,,P2,No,Yes
+175360879,[AWS_EC2] Memory usage high {{host.name}} - {{name.name}},query alert,production,environment:production;team:noc-alert;team:noc-l2/l3,,,P2,Yes,Yes
+175362965,[AWS_EC2] Disk usage is high for {{host.name}} - {{name.name}},query alert,production,environment:production;service:EC2;Feature: AWS;team:noc-alert;team:noc-l2/l3,,,P2,Yes,Yes
+175363923,[AWS_EC2] Host restart detected {{name.name}} - {{host.name}},query alert,production,environment:production;team:noc-alert;team:noc-l2/l3,,,P2,Yes,Yes
+175369172,[AWS_LB] Unhealthy Host Detected for {{loadbalancer.name}} in Production on ECONET Account.,query alert,production,environment:production;team:noc-alert;team:noc-l2/l3,,,P1,No,Yes
+175448899,[AWS_LB] High Target 4XX Error Detected for {{loadbalancer.name}} in Production on ECONET Account.,query alert,production,environment:production;team:noc-alert;team:noc-l2/l3,,,P3,No,Yes
+175449417,[AWS_LB] High 4XX Error Detected for {{loadbalancer.name}} in Production on ECONET Account.,query alert,production,Feature: AWS;environment:production;service:loadbalancer;team:noc-alert;team:noc-l2/l3,,,P3,No,Yes
+175451516,[AWS_LB] High 5XX Error Detected for {{loadbalancer.name}} in Production on ECONET Account.,query alert,production,environment:production;team:noc-alert;team:noc-l2/l3,,,P2,No,Yes
+175451696,[AWS_API Gateway] 5XX Error Rate for REST API {{apiname.name}} in Production,query alert,production,Feature: AWS;environment:production;service:APIGateway;team:noc-alert;team:noc-l2/l3,shreyas.parikh.ctr@rheem.com;RheemConnectNocAlerts@Rheem.com;jonah.harkema@rheem.com;garvish.raval@rheem.com;Yashwanth.Gudivada@Rheem.com,shreyas.parikh.ctr@rheem.com;RheemConnectNocAlerts@Rheem.com;jonah.harkema@rheem.com;garvish.raval@rheem.com;Yashwanth.Gudivada@Rheem.com,,No,Yes
+175452130,[AWS_API Gateway] 4XX Error Rate for REST API {{apiname.name}} in Production,query alert,production,environment:production;Feature: AWS;service:APIGateway;team:noc-alert;team:noc-l2/l3,,,P4,No,Yes
+175452881,[AWS_API Gateway] High latency,query alert,production,environment:production;service:APIGateway;team:noc-alert;team:noc-l2/l3,,,P2,No,Yes
+175457573,[AWS_API Gateway] High Integration latency for {{apiname.name}},query alert,production,environment:production;service:APIGateway;team:noc-alert;team:noc-l2/l3,,,P2,No,Yes
+175880721,[AWS_Lambda] High Error Rate Detected of {{functionname.name}} in Staging on ECONET Account.,query alert,staging,Feature: AWS;environment:staging;team:noc-alert;team:noc-l2/l3,,,P2,Yes,Yes
+175881224,[AWS_Lambda] Throttled Executions Detected for {{functionname.name}} in Staging on ECONET Account.,query alert,staging,Feature: AWS;environment:staging;team:noc-alert;team:noc-l2/l3,,,P2,No,Yes
+175891926,[AWS_EC2] Memory usage high {{host.name}} - {{name.name}} in Staging,query alert,staging,environment:staging;team:noc-alert;team:noc-l2/l3,,,P3,Yes,Yes
+175893146,[AWS_EC2] Disk usage is high for {{host.name}} - {{name.name}} in Staging.,query alert,staging,AWS;EC2;environment:staging;team:noc-alert;team:noc-l2/l3,,,P3,Yes,Yes
+175893356,[AWS_EC2] Host restart detected {{name.name}} - {{host.name}} in Staging.,query alert,staging,environment:staging;team:noc-alert;team:noc-l2/l3,,,P3,Yes,Yes
+176115140,[AWS_LB] Unhealthy Host Detected for {{loadbalancer.name}} in Staging on ECONET Account.,query alert,staging,Feature: AWS;environment:staging;team:noc-alert;team:noc-l2/l3,,,P2,Yes,Yes
+176117035,[AWS_LB] High 4XX Error Detected for {{loadbalancer.name}} in Staging on ECONET Account.,query alert,staging,Feature: AWS;environment:staging;team:noc-alert;team:noc-l2/l3,,,P4,Yes,Yes
+176119091,[AWS_LB] High Target 4XX Error Detected for {{loadbalancer.name}} in Staging on ECONET Account.,query alert,staging,Feature: AWS;environment:staging;team:noc-alert;team:noc-l2/l3,,,P4,Yes,Yes
+176119150,[AWS_LB] High 5XX Error Detected for {{loadbalancer.name}} in Staging on ECONET Account.,query alert,staging,Feature: AWS;environment:staging;team:noc-alert;team:noc-l2/l3,,,P3,Yes,Yes
+176125144,[AWS_API Gateway] 5XX Error Rate for REST API {{apiname.name}} in Staging,query alert,staging,environment:staging;team:noc-alert;team:noc-l2/l3,,,P4,Yes,Yes
+176125409,[AWS_API Gateway] 4XX Error Rate for REST API {{apiname.name}} in Staging,query alert,staging,environment:staging;team:noc-alert;team:noc-l2/l3,,,P4,No,Yes
+176126006,[AWS_API Gateway] High latency,query alert,staging,environment:staging;team:noc-alert;team:noc-l2/l3,,,P4,No,Yes
+176126198,[AWS_API Gateway] High Integration latency,query alert,staging,environment:staging;team:noc-l2/l3;team:noc-alert,,,P4,No,Yes
+238092666,[RC - Production] OOMKill Detection on {{pod_name.name}} in Namespace: {{kube_namespace.name}} on Clustername : {{kube_cluster_name.name}},query alert,production,team:noc-l2/l3;environment:production,,,P1,Yes,Yes
+238095573,[RC - Production] Kubernetes Node Status – NotReady / Unknown Detected on Node: {{kube_node.name}}  Cluster: {{cluster_name.name}}),query alert,production,team:noc-l2/l3;environment:production,,,P1,Yes,Yes
+240772026,[Synthetics] Create Temporary Email and Extract Text from Email Body,synthetics alert,,team:noc-alert;probe_dc:aws:ap-northeast-2;probe_dc:aws:eu-west-2;probe_dc:aws:sa-east-1;probe_dc:aws:us-east-2;check_type:browser;check_status:paused;ci_execution_rule:blocking,,,,Yes,No
+241732282,[Synthetics] MyRheem-Login,synthetics alert,,team:noc-alert;team:noc-l2/l3;probe_dc:aws:us-east-1;check_type:browser;check_status:paused;ci_execution_rule:blocking,,,,Yes,No
+241734887,[Synthetics] Latency / Response Time (from template),synthetics alert,,team:noc-alert;probe_dc:aws:ap-northeast-2;probe_dc:aws:eu-west-2;probe_dc:aws:sa-east-1;probe_dc:aws:us-east-2;check_type:api;check_status:paused;ci_execution_rule:blocking,,,,Yes,No
+241738808,[Synthetics] QA - TVM API Uptime,synthetics alert,QA,team:noc-alert;team:noc-l2/l3;env:QA;probe_dc:aws:us-east-1;probe_dc:aws:us-east-2;check_type:api;check_status:paused;ci_execution_rule:blocking,rheemconnectnocalerts@rheem.com,rheemconnectnocalerts@rheem.com,P1,Yes,No
+244765114,[RC - Production] - MQTT Shared Topic Queues,query alert,production,environment:production,RheemConnectNocAlerts@Rheem.com,RheemConnectNocAlerts@Rheem.com,P1,Yes,Yes
+245045976,[RC - Production] - Heap Usage By Code Service Sum Across Nodes,query alert,production,environment:production,RheemConnectNocAlerts@Rheem.com,RheemConnectNocAlerts@Rheem.com,P1,Yes,No
+246387310,[RC - Production] - MQTT Devices Active Connections Per instance,query alert,production,environment:production,RheemConnectNocAlerts@Rheem.com,RheemConnectNocAlerts@Rheem.com,P1,Yes,Yes
+251985031,[TVM - Staging] - TVM portal login failed detected,synthetics alert,staging,type:tvm;env:staging;team:noc-alert;probe_dc:aws:us-east-1;check_type:browser;check_status:live;ci_execution_rule:blocking,RheemConnectNocAlerts@Rheem.com,RheemConnectNocAlerts@Rheem.com,P2,No,Yes
+251987314,[TVM - Production] - TVM portal login failed detected,synthetics alert,production,type:tvm;env:production;team:noc-alert;probe_dc:aws:us-east-1;check_type:browser;check_status:live;ci_execution_rule:blocking,RheemConnectNocAlerts@Rheem.com;rheemconnectdevops@rheem.com;jonah.harkema@rheem.com;mason.mularoni@rheem.com,RheemConnectNocAlerts@Rheem.com;rheemconnectdevops@rheem.com;jonah.harkema@rheem.com;mason.mularoni@rheem.com,P1,No,Yes
+252955795,[TVE - Production] OOMKill Detection on {{pod_name.name}} in Namespace: {{kube_namespace.name}} on Clustername : {{kube_cluster_name.name}},query alert,production,team:noc-l2/l3;environment:production,,,P1,Yes,Yes
+252956000,[TVE- Production] The pod {{pod_name.name}} in namespace {{kube_namespace.name]}} has restarted,query alert,production,environment:production,,,P1,Yes,Yes
+262082278,[AWS_Route53] DNS Queries Spike for hostedzoneID: {{hostedzoneid.name}},query alert,production,environment:production;service:Route53;team:noc-alert;team:noc-l2/l3,,,P3,No,Yes
+266904338,[Synthetics] Uptime Monitor (from template),synthetics alert,,team:noc-alert;probe_dc:aws:ap-northeast-2;probe_dc:aws:eu-west-2;probe_dc:aws:sa-east-1;probe_dc:aws:us-east-2;check_type:api;check_status:paused;ci_execution_rule:blocking,,,,Yes,No
+266980428,[AWS_Route53] DNS Query Count - z2m15y8jwcce5p,query alert,,,,,P4,Yes,No
+266981462,[AWS_Route53] DNS Queries Spike Composite - z2m15y8jwcce5p,composite,,,,,P4,No,Yes
+267462860,[Synthetics] Uptime Monitor (from template),synthetics alert,,team:noc-alert;probe_dc:aws:ap-northeast-2;probe_dc:aws:eu-west-2;probe_dc:aws:sa-east-1;probe_dc:aws:us-east-2;check_type:api;check_status:paused;ci_execution_rule:blocking,,,,Yes,No
+268400239,Prod - JVM Heap Memory Committed High for {{host.name}},query alert,production,environment:production,,,P2,No,Yes
+268402632,Prod - JVM Heap Memory Usage is high for {{host.name}},query alert,production,environment:production,,,P2,No,Yes
+268407777,Prod - JVM Thread Count is High for {{host.name}},query alert,production,environment:production,,,P2,No,Yes
+271366563,[Synthetics] Staging-TVM-APITest,synthetics alert,staging,type:healthcheck;env:staging;team:noc-alert;team:noc-l2/l3;probe_dc:aws:us-east-1;check_type:api;check_status:live;ci_execution_rule:blocking,RheemConnectNocAlerts@Rheem.com,RheemConnectNocAlerts@Rheem.com,P2,No,Yes
+271367008,[Synthetics] Production-TVM-APITest,synthetics alert,production,type:healthcheck;env:production;team:noc-alert;team:noc-l2/l3;probe_dc:aws:us-east-1;check_type:api;check_status:live;ci_execution_rule:blocking,RheemConnectNocAlerts@Rheem.com;mason.mularoni@rheem.com;jonah.harkema@rheem.com,RheemConnectNocAlerts@Rheem.com;mason.mularoni@rheem.com;jonah.harkema@rheem.com,P1,No,Yes
+271401484,[Synthetics] MyRheem V5 - Staging API Test,synthetics alert,staging,type:myrheem;env:staging;team:noc-alert;probe_dc:aws:us-east-1;check_type:api;check_status:live;ci_execution_rule:blocking,RheemConnectNocAlerts@Rheem.com;rheemconnectdevops@rheem.com;jonah.harkema@rheem.com,RheemConnectNocAlerts@Rheem.com;rheemconnectdevops@rheem.com;jonah.harkema@rheem.com,P3,No,Yes
+271401840,[Synthetics] MyRheem V5 - Production API Test,synthetics alert,production,type:myrheem;env:production;team:noc-alert;probe_dc:aws:us-east-1;check_type:api;check_status:live;ci_execution_rule:blocking,RheemConnectNocAlerts@Rheem.com;rheemconnectdevops@rheem.com;jonah.harkema@rheem.com;mason.mularoni@rheem.com,RheemConnectNocAlerts@Rheem.com;rheemconnectdevops@rheem.com;jonah.harkema@rheem.com;mason.mularoni@rheem.com,P1,No,Yes
+276352915,SMS_Test : [AWS_EC2] CPU utilization high {{host.name}},query alert,production,environment:production;severity:P1;provider:AWS;service:EC2;team:shreyas-test,,,P3,Yes,Yes
+280770363,[AWS_Route53] DNS Query Count - z3o8wu8l9fcs6s,query alert,,,,,P4,No,No
+280771137,[AWS_Route53] DNS Queries Spike Composite - z3o8wu8l9fcs6s,composite,,service:Route53,,,P4,No,Yes
+284817368,[TVM - Production] JavaScript Error Rate Increased.,rum alert,production,team:noc-l2/l3;env:production,,,P1,Yes,No
+284821442,[TVM - Production] TVM synthetic Test Success Rate Dropped on Test: {{test_name.name}},query alert,production,team:noc-l2/l3;env:production,RheemConnectNocAlerts@Rheem.com,RheemConnectNocAlerts@Rheem.com,P2,No,No
+285197807,[TVM - Staging] TVM synthetic Test Success Rate Dropped on Test: {{test_name.name}},query alert,staging,env:staging;team:noc-l2/l3,RheemConnectNocAlerts@Rheem.com,RheemConnectNocAlerts@Rheem.com,P3,No,No
+285198565,[TVM - Staging] JavaScript Error Rate Increased.,rum alert,production,team:noc-l2/l3;env:production,,,P1,Yes,No
+294676426,[Synthetics] Staging-TVE-PartnerLocation-APITest,synthetics alert,staging,type:tve_healthcheck;env:staging;team:noc-alert;team:noc-l2/l3;probe_dc:aws:us-east-1;check_type:api;check_status:paused;ci_execution_rule:blocking,RheemConnectNocAlerts@Rheem.com;rheemconnectdevops@rheem.com;jonah.harkema@rheem.com,RheemConnectNocAlerts@Rheem.com;rheemconnectdevops@rheem.com;jonah.harkema@rheem.com,P2,Yes,Yes
+294677093,[Synthetics] Production-TVE-PartnerLocation-APITest,synthetics alert,production,env:production;team:noc-alert;team:noc-l2/l3;type:tve_healthcheck;probe_dc:aws:us-east-1;check_type:api;check_status:live;ci_execution_rule:blocking,RheemConnectNocAlerts@Rheem.com;rheemconnectdevops@rheem.com;jonah.harkema@rheem.com,RheemConnectNocAlerts@Rheem.com;rheemconnectdevops@rheem.com;jonah.harkema@rheem.com,P1,No,Yes
+308647283,SMS_Test : [Datadog] Infra host - Usage Increased,query alert,,*;team:noc-l2/l3,,,P2,No,No
+309816085,[Synthetics] ECONET-Staging-APITest,synthetics alert,staging,type:econet;env:staging;team:noc-alert;probe_dc:aws:us-east-1;check_type:api;check_status:live;ci_execution_rule:blocking,RheemConnectNocAlerts@Rheem.com,RheemConnectNocAlerts@Rheem.com,,No,Yes
+316054120,EcoNet Setpoint Test — Failure Alert,query alert,production,environment:production;type:econet;severity:P1,jonah.harkema@rheem.com;RheemConnectNocAlerts@Rheem.com,jonah.harkema@rheem.com;RheemConnectNocAlerts@Rheem.com,,No,Yes
+324386752,[PROD] The Loki-0 pod has restarted,query alert,production,team:noc-alert;environment:production,,,P1,No,Yes
+324386890,[STAG] The Loki-0 pod has restarted,query alert,production,team:noc-alert;environment:production,,,P1,No,Yes
+329518934,[STAGING] [AWS_EKS] Kubernetes Node Status – NotReady / Unknown Detected on Cluster: {{cluster_name.name}}) Node - {{node.name}},query alert,staging,env:staging;feature:AWS;managed-by:terraform;service:EKS;team:noc-l2/l3,,,P2,No,Yes
+329518935,[STAGING] [AWS_EKS] Pods are not in ready state in {{kube_cluster_name.name}} - pod status- {{pod_phase.name}},query alert,staging,env:staging;feature:AWS;managed-by:terraform;service:EKS;team:noc-l2/l3,,,P1,No,Yes
+329531531,[Datadog] Infra host - Usage Increased,query alert,,managed-by:terraform;severity:high;team:noc-l2/l3;type:datadog,,,P2,No,Yes
+329658821,[PROD] [AWS_EKS] Pods are not in ready state in {{kube_cluster_name.name}} - pod status- {{pod_phase.name}},query alert,production,env:production;feature:AWS;managed-by:terraform;service:EKS;team:noc-l2/l3,,,P1,No,Yes
+329658822,[PROD] [AWS_EKS] Kubernetes Node Status – NotReady / Unknown Detected on Cluster: {{cluster_name.name}}) Node - {{node.name}},query alert,production,env:production;feature:AWS;managed-by:terraform;service:EKS;team:noc-l2/l3,,,P2,No,Yes
+329672290,[AWS_Lambda] High Error Rate Detected of {{functionname.name}} in Production on ECONET Account.,query alert,production,Feature:AWS;env:production;service:lambda;team:noc-alert;team:noc-l2/l3,,,P2,Yes,Yes
+330426123,[Datadog] Product Analytics Sessions Usage Increased,query alert,,managed-by:terraform;severity:high;team:noc-l2/l3;type:datadog,,,P2,No,Yes
+330460076,[Datadog] Ingested logs - Usage Increased,query alert,,managed-by:terraform;severity:high;team:noc-l2/l3;type:datadog,,,P2,No,Yes
+330474583,[Datadog] Synthetics Browser Test Runs - Usage Increased,query alert,,managed-by:terraform;severity:high;team:noc-l2/l3;type:datadog,,,P2,No,Yes
+330474584,[Datadog] Synthetics API Test Runs - Usage Increased,query alert,,managed-by:terraform;severity:high;team:noc-l2/l3;type:datadog,,,P2,No,Yes
+331364994,[Datadog] Indexed logs - Usage Increased,query alert,,managed-by:terraform;severity:high;team:noc-l2/l3;type:datadog,,,P2,No,Yes
+331387565,[Datadog] Containers- Usage Increased,query alert,,managed-by:terraform;severity:high;team:noc-l2/l3;type:datadog,,,P2,No,Yes
+331387566,[Datadog] - ECS: Serverless App Instances Usage Increased,query alert,,managed-by:terraform;severity:high;team:noc-l2/l3;type:datadog,,,P2,No,Yes
+331387567,[Datadog] DBM Host Count Increased,query alert,,managed-by:terraform;severity:high;team:noc-l2/l3;type:datadog,,,P2,No,Yes
+331387568,[Datadog] Custom metrics - Usage Increased,query alert,,managed-by:terraform;severity:high;team:noc-l2/l3;type:datadog,,,P2,No,Yes
+331443286,[Datadog] Serverless Workload Functions  - Usage Increased,query alert,,managed-by:terraform;severity:high;team:noc-l2/l3;type:datadog,,,P2,No,Yes
+331443287,[Datadog] RUM Measure  - Usage Increased,query alert,,managed-by:terraform;severity:high;team:noc-l2/l3;type:datadog,,,P2,No,Yes
+331443288,[Datadog] RUM Investigate - Usage Increased,query alert,,managed-by:terraform;severity:high;team:noc-l2/l3;type:datadog,,,P2,No,Yes
+331443290,[Datadog] Serverless App Instances - Usage Increased,query alert,,managed-by:terraform;severity:high;team:noc-l2/l3;type:datadog,,,P2,No,Yes
+337405345,[PROD] [RC] Drop in Wifi Adapter Connected Devices,query alert,production,Feature: RC;environment:production;service:EKS,RheemConnectNocAlerts@Rheem.com,RheemConnectNocAlerts@Rheem.com,P1,No,Yes
+337435367,[MongoDB Atlas] Cost Increase observed on MongoDB Atlas,cost alert,,feature: MongoDB;team:noc-l2/l3,,,P2,No,Yes
+340690018,[MyRheem - Staging] MyRheem synthetic Test Success Rate Dropped on Test: {{test_name.name}},query alert,staging,env:staging;team:noc-l2/l3,RheemConnectNocAlerts@Rheem.com,RheemConnectNocAlerts@Rheem.com,P3,No,No
+346505847,Internet Connectivity is  Down {{host.name}},query alert,,host:pico-us-office,,,P2,No,Yes
+346507479,WiFi Connectivity is  Down {{host.name}},query alert,,host:pico-us-office,,,P2,No,Yes
+346514278,MQTT TLS Connectivity Failure {{host.name}},query alert,,host:pico-us-office,,,P2,No,Yes
+346518317,WiFi Signal Strength Weak {{host.name}},query alert,,host:pico-us-office,,,P2,No,Yes
+348963432,[PROD] [RC] Container Restart Detected for WiFi Adapter in Production,query alert,production,team:noc-alert;Feature: RC;service:EKS;environment:production,RheemConnectNocAlerts@Rheem.com,RheemConnectNocAlerts@Rheem.com,P1,No,Yes
+348984854,[PROD] [RC] High Pod CPU Utilization Detected for WiFi Adapter,query alert,production,team:noc-alert;environment:production;service:EKS;Feature: RC,RheemConnectNocAlerts@Rheem.com,RheemConnectNocAlerts@Rheem.com,P2,No,Yes
+348989934,[PROD] [RC] High Pod Memory Utilization Detected for WiFi Adapter in Production,query alert,production,team:noc-alert;environment:production;service:EKS;Feature: RC,RheemConnectNocAlerts@Rheem.com,RheemConnectNocAlerts@Rheem.com,P2,No,Yes
+351025903,[MongoDB Atlas]  Replica Set Health Degraded {{clustername.name}},query alert,,team:noc-l2/l3;feature: MongoDB,,,P1,No,Yes

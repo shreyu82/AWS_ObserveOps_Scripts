@@ -1,0 +1,2 @@
+﻿source_ip,total_requests,4xx_requests,statuses,methods,paths,unique_request_ids,first_seen_utc,last_seen_utc
+IP_NOT_LOGGED,3,3,401:3,,/partnerEquipmentData:3,0,2026-08-17 06:41:11.340,2026-08-17 06:51:11.358

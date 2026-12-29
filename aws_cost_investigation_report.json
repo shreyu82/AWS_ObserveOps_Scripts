@@ -1,0 +1,159 @@
+{
+  "generated_at_utc": "2026-10-09T19:51:04.999455+00:00",
+  "account_id": "637770618753",
+  "profile": "mfa",
+  "credential_source": "profile:mfa",
+  "detected_region": "not-configured",
+  "cost_explorer_region": "us-east-1",
+  "metric": "UnblendedCost",
+  "analysed_date": "2026-10-09",
+  "comparison_date": "2026-10-08",
+  "thresholds": {
+    "daily": 900.0,
+    "monthly": 25000.0
+  },
+  "daily_analysis": {
+    "previous_cost": 927.997718199,
+    "current_cost": 150.4715622871,
+    "increase": -777.5261559119,
+    "percentage_change": -83.78535212574383,
+    "threshold_breached": false
+  },
+  "monthly_analysis": {
+    "month_to_date_cost": 8494.0902049441,
+    "remaining_forecast": 0.0,
+    "projected_month_total": 8494.0902049441,
+    "simple_run_rate_projection": 29257.421817029677,
+    "threshold_breached": false
+  },
+  "daily_trend": [
+    {
+      "date": "2026-10-06",
+      "cost": 982.1375196035,
+      "estimated": true
+    },
+    {
+      "date": "2026-10-07",
+      "cost": 920.5872717721,
+      "estimated": true
+    },
+    {
+      "date": "2026-10-08",
+      "cost": 927.997718199,
+      "estimated": true
+    },
+    {
+      "date": "2026-10-09",
+      "cost": 150.4715622871,
+      "estimated": true
+    }
+  ],
+  "top_service_increases": [
+    {
+      "service": "Amazon CloudFront",
+      "previous_cost": 2.3567e-06,
+      "current_cost": 1.65465e-05,
+      "increase": 1.41898e-05,
+      "percentage_change": 602.1046378410489
+    },
+    {
+      "service": "AWS Step Functions",
+      "previous_cost": 2.22e-08,
+      "current_cost": 3.46e-08,
+      "increase": 1.24e-08,
+      "percentage_change": 55.85585585585586
+    },
+    {
+      "service": "AWS Migration Hub Refactor Spaces",
+      "previous_cost": 0.0,
+      "current_cost": 0.0,
+      "increase": 0.0,
+      "percentage_change": 0.0
+    },
+    {
+      "service": "CloudWatch Events",
+      "previous_cost": 0.0,
+      "current_cost": 0.0,
+      "increase": 0.0,
+      "percentage_change": 0.0
+    },
+    {
+      "service": "AWS Service Catalog",
+      "previous_cost": 0.0,
+      "current_cost": 0.0,
+      "increase": 0.0,
+      "percentage_change": 0.0
+    },
+    {
+      "service": "AWS Payment Cryptography",
+      "previous_cost": 0.0006,
+      "current_cost": 0.0006,
+      "increase": 0.0,
+      "percentage_change": 0.0
+    },
+    {
+      "service": "AWS Glue",
+      "previous_cost": 0.0,
+      "current_cost": 0.0,
+      "increase": 0.0,
+      "percentage_change": 0.0
+    },
+    {
+      "service": "Amazon DocumentDB (with MongoDB compatibility)",
+      "previous_cost": 0.0,
+      "current_cost": 0.0,
+      "increase": 0.0,
+      "percentage_change": 0.0
+    },
+    {
+      "service": "Amazon Glacier",
+      "previous_cost": 1.82e-08,
+      "current_cost": 6.4e-09,
+      "increase": -1.18e-08,
+      "percentage_change": -64.83516483516483
+    },
+    {
+      "service": "Amazon Elastic File System",
+      "previous_cost": 5.52e-08,
+      "current_cost": 1.38e-08,
+      "increase": -4.14e-08,
+      "percentage_change": -75.0
+    },
+    {
+      "service": "Amazon Simple Notification Service",
+      "previous_cost": 5.8034e-06,
+      "current_cost": 2.009e-06,
+      "increase": -3.7944e-06,
+      "percentage_change": -65.38236206361788
+    },
+    {
+      "service": "AWS Backup",
+      "previous_cost": 8.1012e-06,
+      "current_cost": 0.0,
+      "increase": -8.1012e-06,
+      "percentage_change": -100.0
+    },
+    {
+      "service": "Amazon Neptune",
+      "previous_cost": 9.71112e-05,
+      "current_cost": 8.0926e-06,
+      "increase": -8.90186e-05,
+      "percentage_change": -91.66666666666667
+    },
+    {
+      "service": "Amazon DynamoDB",
+      "previous_cost": 0.0001545709,
+      "current_cost": 3.78046e-05,
+      "increase": -0.0001167663,
+      "percentage_change": -75.54222690040622
+    },
+    {
+      "service": "Amazon Simple Queue Service",
+      "previous_cost": 0.0907389124,
+      "current_cost": 0.026456899,
+      "increase": -0.0642820134,
+      "percentage_change": -70.84282993896673
+    }
+  ],
+  "alert": false
+}

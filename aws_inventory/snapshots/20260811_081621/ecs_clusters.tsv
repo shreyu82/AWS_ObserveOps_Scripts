@@ -1,0 +1,6 @@
+ResourceKey	AccountId	Region	ClusterName	ClusterArn	Status	RegisteredContainerInstances	RunningTasks	PendingTasks	ActiveServices
+ecs-cluster|637770618753\r|us-east-1|arn:aws:ecs:us-east-1:637770618753:cluster/ecobee-ecs-dev	637770618753\r	us-east-1	ecobee-ecs-dev	arn:aws:ecs:us-east-1:637770618753:cluster/ecobee-ecs-dev	ACTIVE	0	1	0	1
+ecs-cluster|637770618753\r|us-east-1|arn:aws:ecs:us-east-1:637770618753:cluster/ecobee-ecs-production	637770618753\r	us-east-1	ecobee-ecs-production	arn:aws:ecs:us-east-1:637770618753:cluster/ecobee-ecs-production	ACTIVE	0	5	0	1
+ecs-cluster|637770618753\r|us-east-1|arn:aws:ecs:us-east-1:637770618753:cluster/ecobee-ecs-qa	637770618753\r	us-east-1	ecobee-ecs-qa	arn:aws:ecs:us-east-1:637770618753:cluster/ecobee-ecs-qa	ACTIVE	0	1	0	1
+ecs-cluster|637770618753\r|us-east-1|arn:aws:ecs:us-east-1:637770618753:cluster/ecobee-ecs-staging	637770618753\r	us-east-1	ecobee-ecs-staging	arn:aws:ecs:us-east-1:637770618753:cluster/ecobee-ecs-staging	ACTIVE	0	1	0	1
+ecs-cluster|637770618753\r|us-east-1|arn:aws:ecs:us-east-1:637770618753:cluster/rheem-connect-apps-dev	637770618753\r	us-east-1	rheem-connect-apps-dev	arn:aws:ecs:us-east-1:637770618753:cluster/rheem-connect-apps-dev	ACTIVE	0	1	0	1

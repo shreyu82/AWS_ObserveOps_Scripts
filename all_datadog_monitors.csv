@@ -1,0 +1,121 @@
+﻿monitor_id,monitor_name
+19056780,[RC - Production] CPU Load is high on  {{pod_name.name}} in Namespace: {{kube_namespace.name}} on Clustername : {{kube_cluster_name.name}}
+111902300,[AWS] Increased Cost on {{functionname.name}} in {{region.name}} for {{aws_account.name}}
+114249417,[RC - Staging] System Memory in use (%) is high on {{pod_name.name}} in Namespace: {{kube_namespace.name}} on Clustername : {{kube_cluster_name.name}}
+114251940,[RC - Production] System Memory is high on DB {{pod_name.name}} in Namespace: {{kube_namespace.name}} on {{kube_cluster_name}}
+114565255,[RC - Production] System Memory in use (%) is high on {{pod_name.name}} in Namespace: {{kube_namespace.name}} on Clustername : {{kube_cluster_name.name}}
+116642899,[RC - Production] Disk Usage High on {{pod_name.name}} in Namespace: {{kube_namespace.name}} on Clustername : {{kube_cluster_name.name}}
+116652601,[RC - Staging] CPU Load is high on  {{pod_name.name}} in Namespace: {{kube_namespace.name}} on Clustername : {{kube_cluster_name.name}}
+116653707,[RC - Staging] Disk Usage High on {{pod_name.name}} in Namespace: {{kube_namespace.name}} on Clustername : {{kube_cluster_name.name}}
+130391361,[ClearBlade] HTTP Count Failure increased on Production
+150583954,[ClearBlade] Stream Service Failing for {{environment.name}} and {{system_key.name}}
+154272627,[SLO] DNS query decreasing
+154670855,[Jenkins] System Disk Usage High on {{host.name}}
+154680836,[Jenkins] System Memory is running low on Jenkins Host {{host.name}}
+154682811,[Jenkins] Disk space is low on Jenkins Instance {{host.name}}
+155404322,AWS | Cost Increase on {{billingaccountname.name}}
+156094028,[RC - Production] - HAProxy Persistent MQTT Connection Droped in Sum Across Nodes
+156191270,[RC - Production] - MQTT Active Connected Devices Dropped in Sum Across Nodes
+157942222,Twilio | Cost increase on 160$ per/day.
+158635356,AWS | Cost Increase on AWS account (johnprheem)
+159978363,[ClearBlade] Stream service failing for {{environment.name}}  and {{system_key.name}}
+161940898,Certificate To Be Expired [*.rheemCONNECT.com ]
+161941166,Certificate To Be Expired [*.rheemcert.com ]
+164366391,[RC - Production] The pod {{pod_name.name}} in namespace {{kube_namespace.name}} has restarted!
+164813116,AWS | Cost Increase on AWS account (RheemConnect Core Account)
+164821070,[RC - Staging] - The pod {{pod_name.name}} in namespace {{kube_namespace.name]}} has restarted!
+165055677,[RC - Production] - WiFi Adapter Connected Devices Dropped
+169530100,[RC] RC Connected Devices
+169636358,CB Connected MQTT App Users
+171311258,[AWS_Lambda] Timeout Breach Detected for {{functionname.name}} in {{region.name}} on ECONET Account.
+171541969,[AWS_Lambda] Timeout Breach Detected for {{functionname.name}} in Production on ECONET Account.
+175266101,[AWS_EC2] CPU utilization high {{host.name}}
+175357988,[AWS_Lambda] Throttled Executions Detected for {{functionname.name}} in Production on ECONET Account.
+175360879,[AWS_EC2] Memory usage high {{host.name}} - {{name.name}}
+175362965,[AWS_EC2] Disk usage is high for {{host.name}} - {{name.name}}
+175363923,[AWS_EC2] Host restart detected {{name.name}} - {{host.name}}
+175369172,[AWS_LB] Unhealthy Host Detected for {{loadbalancer.name}} in Production on ECONET Account.
+175448899,[AWS_LB] High Target 4XX Error Detected for {{loadbalancer.name}} in Production on ECONET Account.
+175449417,[AWS_LB] High 4XX Error Detected for {{loadbalancer.name}} in Production on ECONET Account.
+175451516,[AWS_LB] High 5XX Error Detected for {{loadbalancer.name}} in Production on ECONET Account.
+175451696,[AWS_API Gateway] 5XX Error Rate for REST API {{apiname.name}} in Production
+175452130,[AWS_API Gateway] 4XX Error Rate for REST API {{apiname.name}} in Production
+175452881,[AWS_API Gateway] High latency
+175457573,[AWS_API Gateway] High Integration latency for {{apiname.name}}
+175880721,[AWS_Lambda] High Error Rate Detected of {{functionname.name}} in Staging on ECONET Account.
+175881224,[AWS_Lambda] Throttled Executions Detected for {{functionname.name}} in Staging on ECONET Account.
+175891926,[AWS_EC2] Memory usage high {{host.name}} - {{name.name}} in Staging
+175893146,[AWS_EC2] Disk usage is high for {{host.name}} - {{name.name}} in Staging.
+175893356,[AWS_EC2] Host restart detected {{name.name}} - {{host.name}} in Staging.
+176115140,[AWS_LB] Unhealthy Host Detected for {{loadbalancer.name}} in Staging on ECONET Account.
+176117035,[AWS_LB] High 4XX Error Detected for {{loadbalancer.name}} in Staging on ECONET Account.
+176119091,[AWS_LB] High Target 4XX Error Detected for {{loadbalancer.name}} in Staging on ECONET Account.
+176119150,[AWS_LB] High 5XX Error Detected for {{loadbalancer.name}} in Staging on ECONET Account.
+176125144,[AWS_API Gateway] 5XX Error Rate for REST API {{apiname.name}} in Staging
+176125409,[AWS_API Gateway] 4XX Error Rate for REST API {{apiname.name}} in Staging
+176126006,[AWS_API Gateway] High latency
+176126198,[AWS_API Gateway] High Integration latency
+238092666,[RC - Production] OOMKill Detection on {{pod_name.name}} in Namespace: {{kube_namespace.name}} on Clustername : {{kube_cluster_name.name}}
+238095573,[RC - Production] Kubernetes Node Status – NotReady / Unknown Detected on Node: {{kube_node.name}}  Cluster: {{cluster_name.name}})
+240772026,[Synthetics] Create Temporary Email and Extract Text from Email Body
+241732282,[Synthetics] MyRheem-Login
+241734887,[Synthetics] Latency / Response Time (from template)
+241738808,[Synthetics] QA - TVM API Uptime
+244765114,[RC - Production] - MQTT Shared Topic Queues
+245045976,[RC - Production] - Heap Usage By Code Service Sum Across Nodes
+246387310,[RC - Production] - MQTT Devices Active Connections Per instance
+251985031,[TVM - Staging] - TVM portal login failed detected
+251987314,[TVM - Production] - TVM portal login failed detected
+252955795,[TVE - Production] OOMKill Detection on {{pod_name.name}} in Namespace: {{kube_namespace.name}} on Clustername : {{kube_cluster_name.name}}
+252956000,[TVE- Production] The pod {{pod_name.name}} in namespace {{kube_namespace.name]}} has restarted
+262082278,[AWS_Route53] DNS Queries Spike for hostedzoneID: {{hostedzoneid.name}}
+266904338,[Synthetics] Uptime Monitor (from template)
+266980428,[AWS_Route53] DNS Query Count - z2m15y8jwcce5p
+266981462,[AWS_Route53] DNS Queries Spike Composite - z2m15y8jwcce5p
+267462860,[Synthetics] Uptime Monitor (from template)
+268400239,Prod - JVM Heap Memory Committed High for {{host.name}}
+268402632,Prod - JVM Heap Memory Usage is high for {{host.name}}
+268407777,Prod - JVM Thread Count is High for {{host.name}}
+271366563,[Synthetics] Staging-TVM-APITest
+271367008,[Synthetics] Production-TVM-APITest
+271401484,[Synthetics] MyRheem V5 - Staging API Test
+271401840,[Synthetics] MyRheem V5 - Production API Test
+271414018,[MongoDB Atlas] Cost Increase on MongoDB Atlas
+276352915,SMS_Test : [AWS_EC2] CPU utilization high {{host.name}}
+280770363,[AWS_Route53] DNS Query Count - z3o8wu8l9fcs6s
+280771137,[AWS_Route53] DNS Queries Spike Composite - z3o8wu8l9fcs6s
+284817368,[TVM - Production] JavaScript Error Rate Increased.
+284821442,[TVM - Production] TVM synthetic Test Success Rate Dropped on Test: {{test_name.name}}
+285197807,[TVM - Staging] TVM synthetic Test Success Rate Dropped on Test: {{test_name.name}}
+285198565,[TVM - Staging] JavaScript Error Rate Increased.
+294676426,[Synthetics] Staging-TVE-PartnerLocation-APITest
+294677093,[Synthetics] Production-TVE-PartnerLocation-APITest
+308647283,SMS_Test : [Datadog] Infra host - Usage Increased
+309816085,[Synthetics] ECONET-Staging-APITest
+316054120,EcoNet Setpoint Test — Failure Alert
+324386752,[PROD] The Loki-0 pod has restarted
+324386890,[STAG] The Loki-0 pod has restarted
+329518934,[STAGING] [AWS_EKS] Kubernetes Node Status – NotReady / Unknown Detected on Cluster: {{cluster_name.name}}) Node - {{node.name}}
+329518935,[STAGING] [AWS_EKS] Pods are not in ready state in {{kube_cluster_name.name}} - pod status- {{pod_phase.name}}
+329531531,[Datadog] Infra host - Usage Increased
+329606109,[PROD] AWS | Cost Increase on AWS account (RheemConnect Core Account)
+329658821,[PROD] [AWS_EKS] Pods are not in ready state in {{kube_cluster_name.name}} - pod status- {{pod_phase.name}}
+329658822,[PROD] [AWS_EKS] Kubernetes Node Status – NotReady / Unknown Detected on Cluster: {{cluster_name.name}}) Node - {{node.name}}
+329672287,[PROD] AWS_Lambda Timeout Breach Detected for {{functionname.name}}
+329672288,[SEV-2] [PROD] API_Gateway 5XX Error Rate Increased {{apiname.name}}
+329672289,[PROD] [AWS_API Gateway] 4XX Error Rate for {{apiname.name}}
+329672290,[AWS_Lambda] High Error Rate Detected of {{functionname.name}} in Production on ECONET Account.
+330426123,[Datadog] Product Analytics Sessions Usage Increased
+330460076,[Datadog] Ingested logs - Usage Increased
+330474583,[Datadog] Synthetics Browser Test Runs - Usage Increased
+330474584,[Datadog] Synthetics API Test Runs - Usage Increased
+331364994,[Datadog] Indexed logs - Usage Increased
+331387565,[Datadog] Containers- Usage Increased
+331387566,[Datadog] - ECS: Serverless App Instances Usage Increased
+331387567,[Datadog] DBM Hosts Count Increased
+331387568,[Datadog] Custom metrics - Usage Increased
+331443285,[Datadog] RUM Session Replay Last - Usage Increased
+331443286,[Datadog] Serverless Workload Functions  - Usage Increased
+331443287,[Datadog] RUM Measure  - Usage Increased
+331443288,[Datadog] RUM Investigate - Usage Increased
+331443290,[Datadog] Serverless App Instances - Usage Increased

@@ -1,0 +1,25 @@
+## script 
+Python aws_recent_ec2_hosts_table_cli.py
+
+## Check instances launched in the last 24 hours
+python aws_recent_ec2_hosts_table_cli.py --last-hours 24
+
+##Last seven days:
+python aws_recent_ec2_hosts_table_cli.py --last-hours 168
+
+## Check an exact From/To date-time range ( The default timezone is Asia/Kolkata: )
+python aws_recent_ec2_hosts_table_cli.py --from "2026-08-25 00:00:00" --to "2026-08-26 23:59:59"
+
+
+## Pass a different timezone
+For UTC:
+python aws_recent_ec2_hosts_table_cli.py --from "2026-08-25 00:00:00" --to "2026-08-26 23:59:59" --timezone UTC
+
+## Pass AWS profile
+python aws_recent_ec2_hosts_table_cli.py --last-hours 24 --profile rheem-prod
+
+## Pass AWS regions
+python aws_recent_ec2_hosts_table_cli.py --last-hours 24 --regions us-east-1 us-east-2
+
+## Complete
+python aws_recent_ec2_hosts_table_cli.py --from "2026-08-20 00:00:00" --to "2026-08-26 23:59:59" --timezone Asia/Kolkata --profile rheem-prod --regions us-east-1 us-east-2

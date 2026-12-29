@@ -1,0 +1,734 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Datadog Monitor Route Comparison</title>
+<style>
+body{font-family:Segoe UI,Arial,sans-serif;margin:20px;color:#17233c;background:#f6f8fb}
+h1{margin-bottom:6px} .note{color:#52627a;margin-bottom:16px}
+.cards{display:flex;flex-wrap:wrap;gap:12px;margin:14px 0 20px} .card{background:white;border:1px solid #dce3ed;border-radius:8px;padding:12px 16px;min-width:170px}
+.card b{display:block;font-size:22px;color:#17365d}
+.wrap{overflow:auto;background:white;border:1px solid #dce3ed;border-radius:8px}
+table{border-collapse:collapse;width:100%;min-width:1900px} th{position:sticky;top:0;background:#17365d;color:white;padding:9px;border:1px solid #b9c9de}
+td{padding:8px;border:1px solid #dce3ed;vertical-align:top;word-break:break-word} tr.changed td{background:#ffe1e1} tr.same td{background:#e8f5e9} tr.missing td{background:#fff4d6}
+</style></head><body>
+<h1>Datadog Monitor Email Route Comparison</h1>
+<div class="note">Matched primarily by monitor_name. Datadog monitor_id replaces the Lambda monitor_id. Existing Lambda emails are retained, new Datadog emails are appended, and RheemConnectNocAlerts@Rheem.com is added where missing.</div>
+<div class="cards"><div class="card"><span>Lambda rows</span><b>119</b></div><div class="card"><span>Datadog rows</span><b>124</b></div><div class="card"><span>Matched</span><b>106</b></div><div class="card"><span>Changed</span><b>25</b></div><div class="card"><span>Unmatched</span><b>13</b></div><div class="card"><span>NOC email additions</span><b>12</b></div></div>
+<div class="wrap"><table><thead><tr>
+<th>Status</th><th>Match</th><th>Monitor Name</th><th>Lambda ID</th><th>Exported DD ID</th>
+<th>Lambda alert_emails</th><th>Added alert_emails</th><th>Updated alert_emails</th>
+<th>Lambda recovery emails</th><th>Added recovery emails</th><th>Updated recovery emails</th>
+</tr></thead><tbody>
+        <tr class="missing">
+          <td>Not found in DD</td><td>No DD match</td><td>[AdminPortal]_aws.cloudfront.5xx_error_rate</td>
+          <td>160138691</td><td></td>
+          <td>RheemConnectNocAlerts@Rheem.com</td><td></td><td>RheemConnectNocAlerts@Rheem.com</td>
+          <td>RheemConnectNocAlerts@Rheem.com</td><td></td><td>RheemConnectNocAlerts@Rheem.com</td>
+        </tr>
+        <tr class="missing">
+          <td>Not found in DD</td><td>No DD match</td><td>[AdminPortal]_aws.cloudfront.requests</td>
+          <td>160138440</td><td></td>
+          <td>RheemConnectNocAlerts@Rheem.com</td><td></td><td>RheemConnectNocAlerts@Rheem.com</td>
+          <td>RheemConnectNocAlerts@Rheem.com</td><td></td><td>RheemConnectNocAlerts@Rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[AWS] Increased Cost on {{functionname.name}} in {{region.name}} for {{aws_account.name}}</td>
+          <td>111902300</td><td>111902300</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[AWS_API Gateway] 4XX Error Rate for REST API {{apiname.name}} in Production</td>
+          <td>175452130</td><td>175452130</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[AWS_API Gateway] 4XX Error Rate for REST API {{apiname.name}} in Staging</td>
+          <td>176125409</td><td>176125409</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="changed">
+          <td>Changed</td><td>monitor_name</td><td>[AWS_API Gateway] 5XX Error Rate for REST API {{apiname.name}} in Production</td>
+          <td>175451696</td><td>175451696</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td><td>shreyas.parikh.ctr@rheem.com;jonah.harkema@rheem.com;garvish.raval@rheem.com;Yashwanth.Gudivada@Rheem.com</td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com;shreyas.parikh.ctr@rheem.com;jonah.harkema@rheem.com;garvish.raval@rheem.com;Yashwanth.Gudivada@Rheem.com</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td><td>shreyas.parikh.ctr@rheem.com;jonah.harkema@rheem.com;garvish.raval@rheem.com;Yashwanth.Gudivada@Rheem.com</td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com;shreyas.parikh.ctr@rheem.com;jonah.harkema@rheem.com;garvish.raval@rheem.com;Yashwanth.Gudivada@Rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[AWS_API Gateway] 5XX Error Rate for REST API {{apiname.name}} in Staging</td>
+          <td>176125144</td><td>176125144</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="changed">
+          <td>Changed</td><td>monitor_name</td><td>[AWS_API Gateway] High Integration latency</td>
+          <td>175457573</td><td>176126198</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[AWS_API Gateway] High Integration latency</td>
+          <td>176126198</td><td>176126198</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="changed">
+          <td>Changed</td><td>monitor_name</td><td>[AWS_API Gateway] High latency</td>
+          <td>175452881</td><td>176126006</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[AWS_API Gateway] High latency</td>
+          <td>176126006</td><td>176126006</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[AWS_EC2] CPU utilization high {{host.name}}</td>
+          <td>175266101</td><td>175266101</td>
+          <td>rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+          <td>rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="missing">
+          <td>Not found in DD</td><td>No DD match</td><td>[AWS_EC2] CPU utilization high {{host.name}} in Staging.</td>
+          <td>175881710</td><td></td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[AWS_EC2] Disk usage is high for {{host.name}} - {{name.name}}</td>
+          <td>175362965</td><td>175362965</td>
+          <td>rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+          <td>rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[AWS_EC2] Disk usage is high for {{host.name}} - {{name.name}} in Staging.</td>
+          <td>175893146</td><td>175893146</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[AWS_EC2] Host restart detected {{name.name}} - {{host.name}}</td>
+          <td>175363923</td><td>175363923</td>
+          <td>rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+          <td>rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[AWS_EC2] Host restart detected {{name.name}} - {{host.name}} in Staging.</td>
+          <td>175893356</td><td>175893356</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[AWS_EC2] Memory usage high {{host.name}} - {{name.name}}</td>
+          <td>175360879</td><td>175360879</td>
+          <td>rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+          <td>rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[AWS_EC2] Memory usage high {{host.name}} - {{name.name}} in Staging</td>
+          <td>175891926</td><td>175891926</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="changed">
+          <td>Changed</td><td>monitor_name</td><td>[AWS_Lambda] High Error Rate Detected of {{functionname.name}} in Production on ECONET Account.</td>
+          <td>175345856</td><td>329672290</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[AWS_Lambda] High Error Rate Detected of {{functionname.name}} in Staging on ECONET Account.</td>
+          <td>175880721</td><td>175880721</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[AWS_Lambda] Throttled Executions Detected for {{functionname.name}} in Production on ECONET Account.</td>
+          <td>175357988</td><td>175357988</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[AWS_Lambda] Throttled Executions Detected for {{functionname.name}} in Staging on ECONET Account.</td>
+          <td>175881224</td><td>175881224</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[AWS_Lambda] Timeout Breach Detected for {{functionname.name}} in Production on ECONET Account.</td>
+          <td>171541969</td><td>171541969</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[AWS_Lambda] Timeout Breach Detected for {{functionname.name}} in {{region.name}} on ECONET Account.</td>
+          <td>171311258</td><td>171311258</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[AWS_LB] High 4XX Error Detected for {{loadbalancer.name}} in Production on ECONET Account.</td>
+          <td>175449417</td><td>175449417</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[AWS_LB] High 4XX Error Detected for {{loadbalancer.name}} in Staging on ECONET Account.</td>
+          <td>176117035</td><td>176117035</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[AWS_LB] High 5XX Error Detected for {{loadbalancer.name}} in Production on ECONET Account.</td>
+          <td>175451516</td><td>175451516</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[AWS_LB] High 5XX Error Detected for {{loadbalancer.name}} in Staging on ECONET Account.</td>
+          <td>176119150</td><td>176119150</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[AWS_LB] High Target 4XX Error Detected for {{loadbalancer.name}} in Production on ECONET Account.</td>
+          <td>175448899</td><td>175448899</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[AWS_LB] High Target 4XX Error Detected for {{loadbalancer.name}} in Staging on ECONET Account.</td>
+          <td>176119091</td><td>176119091</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[AWS_LB] Unhealthy Host Detected for {{loadbalancer.name}} in Production on ECONET Account.</td>
+          <td>175369172</td><td>175369172</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;garvish.raval@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;garvish.raval@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;garvish.raval@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;garvish.raval@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[AWS_LB] Unhealthy Host Detected for {{loadbalancer.name}} in Staging on ECONET Account.</td>
+          <td>176115140</td><td>176115140</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[AWS_Route53] DNS Queries Spike Composite - z2m15y8jwcce5p</td>
+          <td>266981462</td><td>266981462</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[AWS_Route53] DNS Queries Spike Composite - z3o8wu8l9fcs6s</td>
+          <td>280771137</td><td>280771137</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[AWS_Route53] DNS Queries Spike for hostedzoneID: {{hostedzoneid.name}}</td>
+          <td>262082278</td><td>262082278</td>
+          <td>RheemConnectNocAlerts@Rheem.com</td><td></td><td>RheemConnectNocAlerts@Rheem.com</td>
+          <td>RheemConnectNocAlerts@Rheem.com</td><td></td><td>RheemConnectNocAlerts@Rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[AWS_Route53] DNS Query Count - z2m15y8jwcce5p</td>
+          <td>266980428</td><td>266980428</td>
+          <td>RheemConnectNocAlerts@Rheem.com</td><td></td><td>RheemConnectNocAlerts@Rheem.com</td>
+          <td>RheemConnectNocAlerts@Rheem.com</td><td></td><td>RheemConnectNocAlerts@Rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[AWS_Route53] DNS Query Count - z3o8wu8l9fcs6s</td>
+          <td>280770363</td><td>280770363</td>
+          <td>RheemConnectNocAlerts@Rheem.com</td><td></td><td>RheemConnectNocAlerts@Rheem.com</td>
+          <td>RheemConnectNocAlerts@Rheem.com</td><td></td><td>RheemConnectNocAlerts@Rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[ClearBlade] HTTP Count Failure increased on Production</td>
+          <td>130391361</td><td>130391361</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[ClearBlade] Stream service failing for {{environment.name}}  and {{system_key.name}}</td>
+          <td>159978363</td><td>159978363</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="changed">
+          <td>Changed</td><td>monitor_name</td><td>[ClearBlade] Stream Service Failing for {{environment.name}} and {{system_key.name}}</td>
+          <td>150583954</td><td>159978363</td>
+          <td>RheemConnectNocAlerts@Rheem.com</td><td></td><td>RheemConnectNocAlerts@Rheem.com</td>
+          <td>RheemConnectNocAlerts@Rheem.com</td><td></td><td>RheemConnectNocAlerts@Rheem.com</td>
+        </tr>
+        <tr class="changed">
+          <td>Changed</td><td>monitor_name</td><td>[Datadog] - ECS: Serverless App Instances Usage Increased</td>
+          <td>259532668</td><td>331387566</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="changed">
+          <td>Changed</td><td>monitor_name</td><td>[Datadog] Containers- Usage Increased</td>
+          <td>259565445</td><td>331387565</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="changed">
+          <td>Changed</td><td>monitor_name</td><td>[Datadog] Custom metrics - Usage Increased</td>
+          <td>259548003</td><td>331387568</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="missing">
+          <td>Not found in DD</td><td>No DD match</td><td>[Datadog] DBM Hosts Count Increased</td>
+          <td>259535882</td><td></td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="changed">
+          <td>Changed</td><td>monitor_name</td><td>[Datadog] Indexed logs - Usage Increased</td>
+          <td>259552619</td><td>331364994</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="changed">
+          <td>Changed</td><td>monitor_name</td><td>[Datadog] Infra host - Usage Increased</td>
+          <td>259546981</td><td>329531531</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="changed">
+          <td>Changed</td><td>monitor_name</td><td>[Datadog] Ingested logs - Usage Increased</td>
+          <td>259566743</td><td>330460076</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="changed">
+          <td>Changed</td><td>monitor_name</td><td>[Datadog] Product Analytics Sessions Usage Increased</td>
+          <td>259534096</td><td>330426123</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="changed">
+          <td>Changed</td><td>monitor_name</td><td>[Datadog] RUM Investigate - Usage Increased</td>
+          <td>259556400</td><td>331443288</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="changed">
+          <td>Changed</td><td>monitor_name</td><td>[Datadog] RUM Measure  - Usage Increased</td>
+          <td>259555797</td><td>331443287</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="missing">
+          <td>Not found in DD</td><td>No DD match</td><td>[Datadog] RUM Session Replay Last - Usage Increased</td>
+          <td>259535018</td><td></td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="changed">
+          <td>Changed</td><td>monitor_name</td><td>[Datadog] Serverless App Instances - Usage Increased</td>
+          <td>259557914</td><td>331443290</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="changed">
+          <td>Changed</td><td>monitor_name</td><td>[Datadog] Serverless Workload Functions  - Usage Increased</td>
+          <td>259558243</td><td>331443286</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="changed">
+          <td>Changed</td><td>monitor_name</td><td>[Datadog] Synthetics API Test Runs - Usage Increased</td>
+          <td>259557436</td><td>330474584</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="changed">
+          <td>Changed</td><td>monitor_name</td><td>[Datadog] Synthetics Browser Test Runs - Usage Increased</td>
+          <td>259557009</td><td>330474583</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="missing">
+          <td>Not found in DD</td><td>No DD match</td><td>[Home Skills] GCP average execution time is high on {{region.name}} -- {{function_name.name}} with id {{project_id.name}}</td>
+          <td>114763001</td><td></td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="missing">
+          <td>Not found in DD</td><td>No DD match</td><td>[Home Skills] Memory Allocation usage is high on {{function_name.name}} - {{region.name}} {{project_id.name}}</td>
+          <td>114765668</td><td></td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[Jenkins] Disk space is low on Jenkins Instance {{host.name}}</td>
+          <td>154682811</td><td>154682811</td>
+          <td>rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+          <td>rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[Jenkins] System Disk Usage High on {{host.name}}</td>
+          <td>154670855</td><td>154670855</td>
+          <td>rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+          <td>rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[Jenkins] System Memory is running low on Jenkins Host {{host.name}}</td>
+          <td>154680836</td><td>154680836</td>
+          <td>rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+          <td>rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="missing">
+          <td>Not found in DD</td><td>No DD match</td><td>[MongoDB Atlas] Cost Increase on MongoDB Atlas</td>
+          <td>271414018</td><td></td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[RC - Production] - HAProxy Persistent MQTT Connection Droped in Sum Across Nodes</td>
+          <td>156094028</td><td>156094028</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[RC - Production] - Heap Usage By Code Service Sum Across Nodes</td>
+          <td>245045976</td><td>245045976</td>
+          <td>baris.ture.ctr@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>baris.ture.ctr@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+          <td>baris.ture.ctr@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>baris.ture.ctr@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[RC - Production] - MQTT Active Connected Devices Dropped in Sum Across Nodes</td>
+          <td>156191270</td><td>156191270</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[RC - Production] - MQTT Devices Active Connections Per instance</td>
+          <td>246387310</td><td>246387310</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[RC - Production] - MQTT Shared Topic Queues</td>
+          <td>244765114</td><td>244765114</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="missing">
+          <td>Not found in DD</td><td>No DD match</td><td>[RC - Production] - WiFi Adapter Connected Devices Dropped</td>
+          <td>165055677</td><td></td>
+          <td>ezhilvendan.selvam.ctr@rheem.com;RheemConnectNocAlerts@rheem.com;smit.patel.ctr@rheem.com</td><td></td><td>ezhilvendan.selvam.ctr@rheem.com;RheemConnectNocAlerts@rheem.com;smit.patel.ctr@rheem.com</td>
+          <td>ezhilvendan.selvam.ctr@rheem.com;RheemConnectNocAlerts@rheem.com;smit.patel.ctr@rheem.com</td><td></td><td>ezhilvendan.selvam.ctr@rheem.com;RheemConnectNocAlerts@rheem.com;smit.patel.ctr@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[RC - Production] CPU Load is high on  {{pod_name.name}} in Namespace: {{kube_namespace.name}} on Clustername : {{kube_cluster_name.name}}</td>
+          <td>19056780</td><td>19056780</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[RC - Production] Disk Usage High on {{pod_name.name}} in Namespace: {{kube_namespace.name}} on Clustername : {{kube_cluster_name.name}}</td>
+          <td>116642899</td><td>116642899</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[RC - Production] Kubernetes Node Status – NotReady / Unknown Detected on Node: {{kube_node.name}}  Cluster: {{cluster_name.name}})</td>
+          <td>238095573</td><td>238095573</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[RC - Production] OOMKill Detection on {{pod_name.name}} in Namespace: {{kube_namespace.name}} on Clustername : {{kube_cluster_name.name}}</td>
+          <td>238092666</td><td>238092666</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[RC - Production] System Memory in use (%) is high on {{pod_name.name}} in Namespace: {{kube_namespace.name}} on Clustername : {{kube_cluster_name.name}}</td>
+          <td>114565255</td><td>114565255</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[RC - Production] System Memory is high on DB {{pod_name.name}} in Namespace: {{kube_namespace.name}} on {{kube_cluster_name}}</td>
+          <td>114251940</td><td>114251940</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[RC - Production] The pod {{pod_name.name}} in namespace {{kube_namespace.name}} has restarted!</td>
+          <td>164366391</td><td>164366391</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+          <td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>Artem.Burlakov.ctr@rheem.com;baris.ture.ctr@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[RC - Staging] - The pod {{pod_name.name}} in namespace {{kube_namespace.name]}} has restarted!</td>
+          <td>164821070</td><td>164821070</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[RC - Staging] CPU Load is high on  {{pod_name.name}} in Namespace: {{kube_namespace.name}} on Clustername : {{kube_cluster_name.name}}</td>
+          <td>116652601</td><td>116652601</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[RC - Staging] Disk Usage High on {{pod_name.name}} in Namespace: {{kube_namespace.name}} on Clustername : {{kube_cluster_name.name}}</td>
+          <td>116653707</td><td>116653707</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[RC - Staging] System Memory in use (%) is high on {{pod_name.name}} in Namespace: {{kube_namespace.name}} on Clustername : {{kube_cluster_name.name}}</td>
+          <td>114249417</td><td>114249417</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[RC] RC Connected Devices</td>
+          <td>169530100</td><td>169530100</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[SLO] DNS query decreasing</td>
+          <td>154272627</td><td>154272627</td>
+          <td>RheemConnectNocAlerts@Rheem.com</td><td></td><td>RheemConnectNocAlerts@Rheem.com</td>
+          <td>RheemConnectNocAlerts@Rheem.com</td><td></td><td>RheemConnectNocAlerts@Rheem.com</td>
+        </tr>
+        <tr class="missing">
+          <td>Not found in DD</td><td>No DD match</td><td>[SLO] Rheem_connect portal</td>
+          <td>154205854</td><td></td>
+          <td>RheemConnectNocAlerts@Rheem.com</td><td></td><td>RheemConnectNocAlerts@Rheem.com</td>
+          <td>RheemConnectNocAlerts@Rheem.com</td><td></td><td>RheemConnectNocAlerts@Rheem.com</td>
+        </tr>
+        <tr class="missing">
+          <td>Not found in DD</td><td>No DD match</td><td>[SLO_DR]aws.apigateway.integration_latency.maximum</td>
+          <td>160144818</td><td></td>
+          <td>RheemConnectNocAlerts@Rheem.com</td><td></td><td>RheemConnectNocAlerts@Rheem.com</td>
+          <td>RheemConnectNocAlerts@Rheem.com</td><td></td><td>RheemConnectNocAlerts@Rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[Synthetics] Create Temporary Email and Extract Text from Email Body</td>
+          <td>240772026</td><td>240772026</td>
+          <td>RheemConnectNocAlerts@Rheem.com</td><td></td><td>RheemConnectNocAlerts@Rheem.com</td>
+          <td>RheemConnectNocAlerts@Rheem.com</td><td></td><td>RheemConnectNocAlerts@Rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[Synthetics] ECONET-Staging-APITest</td>
+          <td>309816085</td><td>309816085</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[Synthetics] Latency / Response Time (from template)</td>
+          <td>241734887</td><td>241734887</td>
+          <td>RheemConnectNocAlerts@Rheem.com</td><td></td><td>RheemConnectNocAlerts@Rheem.com</td>
+          <td>RheemConnectNocAlerts@Rheem.com</td><td></td><td>RheemConnectNocAlerts@Rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[Synthetics] MyRheem V5 - Production API Test</td>
+          <td>271401840</td><td>271401840</td>
+          <td>jonah.harkema@rheem.com;mason.mularoni@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>jonah.harkema@rheem.com;mason.mularoni@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+          <td>jonah.harkema@rheem.com;mason.mularoni@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>jonah.harkema@rheem.com;mason.mularoni@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[Synthetics] MyRheem V5 - Staging API Test</td>
+          <td>271401484</td><td>271401484</td>
+          <td>jonah.harkema@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>jonah.harkema@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+          <td>jonah.harkema@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>jonah.harkema@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[Synthetics] MyRheem-Login</td>
+          <td>241732282</td><td>241732282</td>
+          <td>RheemConnectNocAlerts@Rheem.com</td><td></td><td>RheemConnectNocAlerts@Rheem.com</td>
+          <td>RheemConnectNocAlerts@Rheem.com</td><td></td><td>RheemConnectNocAlerts@Rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[Synthetics] Production-TVE-PartnerLocation-APITest</td>
+          <td>294677093</td><td>294677093</td>
+          <td>jonah.harkema@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>jonah.harkema@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+          <td>jonah.harkema@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>jonah.harkema@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[Synthetics] Production-TVM-APITest</td>
+          <td>271367008</td><td>271367008</td>
+          <td>jonah.harkema@rheem.com;mason.mularoni@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>jonah.harkema@rheem.com;mason.mularoni@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+          <td>jonah.harkema@rheem.com;mason.mularoni@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>jonah.harkema@rheem.com;mason.mularoni@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[Synthetics] QA - TVM API Uptime</td>
+          <td>241738808</td><td>241738808</td>
+          <td>rheemconnectnocalerts@rheem.com</td><td></td><td>rheemconnectnocalerts@rheem.com</td>
+          <td>rheemconnectnocalerts@rheem.com</td><td></td><td>rheemconnectnocalerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[Synthetics] Staging-TVE-PartnerLocation-APITest</td>
+          <td>294676426</td><td>294676426</td>
+          <td>jonah.harkema@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>jonah.harkema@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+          <td>jonah.harkema@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>jonah.harkema@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[Synthetics] Staging-TVM-APITest</td>
+          <td>271366563</td><td>271366563</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="changed">
+          <td>Changed</td><td>monitor_name</td><td>[Synthetics] Uptime Monitor (from template)</td>
+          <td>266904338</td><td>267462860</td>
+          <td>RheemConnectNocAlerts@Rheem.com</td><td></td><td>RheemConnectNocAlerts@Rheem.com</td>
+          <td>RheemConnectNocAlerts@Rheem.com</td><td></td><td>RheemConnectNocAlerts@Rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[Synthetics] Uptime Monitor (from template)</td>
+          <td>267462860</td><td>267462860</td>
+          <td>RheemConnectNocAlerts@Rheem.com</td><td></td><td>RheemConnectNocAlerts@Rheem.com</td>
+          <td>RheemConnectNocAlerts@Rheem.com</td><td></td><td>RheemConnectNocAlerts@Rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[TVE - Production] OOMKill Detection on {{pod_name.name}} in Namespace: {{kube_namespace.name}} on Clustername : {{kube_cluster_name.name}}</td>
+          <td>252955795</td><td>252955795</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[TVE- Production] The pod {{pod_name.name}} in namespace {{kube_namespace.name]}} has restarted</td>
+          <td>252956000</td><td>252956000</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[TVM - Production] - TVM portal login failed detected</td>
+          <td>251987314</td><td>251987314</td>
+          <td>jonah.harkema@rheem.com;mason.mularoni@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>jonah.harkema@rheem.com;mason.mularoni@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+          <td>jonah.harkema@rheem.com;mason.mularoni@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>jonah.harkema@rheem.com;mason.mularoni@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[TVM - Production] JavaScript Error Rate Increased.</td>
+          <td>284817368</td><td>284817368</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[TVM - Production] TVM synthetic Test Success Rate Dropped on Test: {{test_name.name}}</td>
+          <td>284821442</td><td>284821442</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[TVM - Staging] - TVM portal login failed detected</td>
+          <td>251985031</td><td>251985031</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[TVM - Staging] JavaScript Error Rate Increased.</td>
+          <td>285198565</td><td>285198565</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>[TVM - Staging] TVM synthetic Test Success Rate Dropped on Test: {{test_name.name}}</td>
+          <td>285197807</td><td>285197807</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>AWS | Cost Increase on AWS account (johnprheem)</td>
+          <td>158635356</td><td>158635356</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>AWS | Cost Increase on AWS account (RheemConnect Core Account)</td>
+          <td>164813116</td><td>164813116</td>
+          <td>garvish.raval@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>garvish.raval@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+          <td>garvish.raval@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td><td></td><td>garvish.raval@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>AWS | Cost Increase on {{billingaccountname.name}}</td>
+          <td>155404322</td><td>155404322</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>CB Connected MQTT App Users</td>
+          <td>169636358</td><td>169636358</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>Certificate To Be Expired [*.rheemcert.com ]</td>
+          <td>161941166</td><td>161941166</td>
+          <td>garvish.raval@rheem.com;jonah.harkema@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com;shreyansh.gandhi.ctr@rheem.com</td><td></td><td>garvish.raval@rheem.com;jonah.harkema@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com;shreyansh.gandhi.ctr@rheem.com</td>
+          <td>garvish.raval@rheem.com;jonah.harkema@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com;shreyansh.gandhi.ctr@rheem.com</td><td></td><td>garvish.raval@rheem.com;jonah.harkema@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com;shreyansh.gandhi.ctr@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>Certificate To Be Expired [*.rheemCONNECT.com ]</td>
+          <td>161940898</td><td>161940898</td>
+          <td>garvish.raval@rheem.com;jonah.harkema@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com;shreyansh.gandhi.ctr@rheem.com</td><td></td><td>garvish.raval@rheem.com;jonah.harkema@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com;shreyansh.gandhi.ctr@rheem.com</td>
+          <td>garvish.raval@rheem.com;jonah.harkema@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com;shreyansh.gandhi.ctr@rheem.com</td><td></td><td>garvish.raval@rheem.com;jonah.harkema@rheem.com;rheemconnectdevops@rheem.com;RheemConnectNocAlerts@rheem.com;shreyansh.gandhi.ctr@rheem.com</td>
+        </tr>
+        <tr class="missing">
+          <td>Not found in DD</td><td>No DD match</td><td>DR 2.0 service is down with Hight latency on {{stage.name}}</td>
+          <td>151993383</td><td></td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+          <td>RheemConnectNocAlerts@rheem.com</td><td></td><td>RheemConnectNocAlerts@rheem.com</td>
+        </tr>
+        <tr class="changed">
+          <td>Changed</td><td>monitor_id</td><td>JVM Heap Memory Committed High for {{host.name}}</td>
+          <td>268400239</td><td>268400239</td>
+          <td>ezhilvendan.selvam.ctr@rheem.com;michael.bergstrom@rheem.com;ritesh.gajjar.ctr@rheem.com;shreyansh.gandhi.ctr@rheem.com;smit.patel.ctr@rheem.com;yash.rachakonda@rheem.com</td><td>RheemConnectNocAlerts@Rheem.com</td><td>ezhilvendan.selvam.ctr@rheem.com;michael.bergstrom@rheem.com;ritesh.gajjar.ctr@rheem.com;shreyansh.gandhi.ctr@rheem.com;smit.patel.ctr@rheem.com;yash.rachakonda@rheem.com;RheemConnectNocAlerts@Rheem.com</td>
+          <td>ezhilvendan.selvam.ctr@rheem.com;michael.bergstrom@rheem.com;ritesh.gajjar.ctr@rheem.com;shreyansh.gandhi.ctr@rheem.com;smit.patel.ctr@rheem.com;yash.rachakonda@rheem.com</td><td>RheemConnectNocAlerts@Rheem.com</td><td>ezhilvendan.selvam.ctr@rheem.com;michael.bergstrom@rheem.com;ritesh.gajjar.ctr@rheem.com;shreyansh.gandhi.ctr@rheem.com;smit.patel.ctr@rheem.com;yash.rachakonda@rheem.com;RheemConnectNocAlerts@Rheem.com</td>
+        </tr>
+        <tr class="changed">
+          <td>Changed</td><td>monitor_id</td><td>JVM Heap Memory Usage is high for {{host.name}}</td>
+          <td>268402632</td><td>268402632</td>
+          <td>ezhilvendan.selvam.ctr@rheem.com;michael.bergstrom@rheem.com;ritesh.gajjar.ctr@rheem.com;shreyansh.gandhi.ctr@rheem.com;smit.patel.ctr@rheem.com;yash.rachakonda@rheem.com</td><td>RheemConnectNocAlerts@Rheem.com</td><td>ezhilvendan.selvam.ctr@rheem.com;michael.bergstrom@rheem.com;ritesh.gajjar.ctr@rheem.com;shreyansh.gandhi.ctr@rheem.com;smit.patel.ctr@rheem.com;yash.rachakonda@rheem.com;RheemConnectNocAlerts@Rheem.com</td>
+          <td>ezhilvendan.selvam.ctr@rheem.com;michael.bergstrom@rheem.com;ritesh.gajjar.ctr@rheem.com;shreyansh.gandhi.ctr@rheem.com;smit.patel.ctr@rheem.com;yash.rachakonda@rheem.com</td><td>RheemConnectNocAlerts@Rheem.com</td><td>ezhilvendan.selvam.ctr@rheem.com;michael.bergstrom@rheem.com;ritesh.gajjar.ctr@rheem.com;shreyansh.gandhi.ctr@rheem.com;smit.patel.ctr@rheem.com;yash.rachakonda@rheem.com;RheemConnectNocAlerts@Rheem.com</td>
+        </tr>
+        <tr class="changed">
+          <td>Changed</td><td>monitor_id</td><td>JVM Thread Count is High for {{host.name}}</td>
+          <td>268407777</td><td>268407777</td>
+          <td>ezhilvendan.selvam.ctr@rheem.com;michael.bergstrom@rheem.com;ritesh.gajjar.ctr@rheem.com;shreyansh.gandhi.ctr@rheem.com;smit.patel.ctr@rheem.com;yash.rachakonda@rheem.com</td><td>RheemConnectNocAlerts@Rheem.com</td><td>ezhilvendan.selvam.ctr@rheem.com;michael.bergstrom@rheem.com;ritesh.gajjar.ctr@rheem.com;shreyansh.gandhi.ctr@rheem.com;smit.patel.ctr@rheem.com;yash.rachakonda@rheem.com;RheemConnectNocAlerts@Rheem.com</td>
+          <td>ezhilvendan.selvam.ctr@rheem.com;michael.bergstrom@rheem.com;ritesh.gajjar.ctr@rheem.com;shreyansh.gandhi.ctr@rheem.com;smit.patel.ctr@rheem.com;yash.rachakonda@rheem.com</td><td>RheemConnectNocAlerts@Rheem.com</td><td>ezhilvendan.selvam.ctr@rheem.com;michael.bergstrom@rheem.com;ritesh.gajjar.ctr@rheem.com;shreyansh.gandhi.ctr@rheem.com;smit.patel.ctr@rheem.com;yash.rachakonda@rheem.com;RheemConnectNocAlerts@Rheem.com</td>
+        </tr>
+        <tr class="changed">
+          <td>Changed</td><td>No DD match</td><td>Powerwatt Predictions are OffTrack</td>
+          <td>136120658</td><td></td>
+          <td>adeppa.l@acldigital.com;dasrao.poul@acldigital.com;garvish.raval@rheem.com;vignesh.alagappan@rheem.com</td><td>RheemConnectNocAlerts@Rheem.com</td><td>adeppa.l@acldigital.com;dasrao.poul@acldigital.com;garvish.raval@rheem.com;vignesh.alagappan@rheem.com;RheemConnectNocAlerts@Rheem.com</td>
+          <td>adeppa.l@acldigital.com;dasrao.poul@acldigital.com;garvish.raval@rheem.com;vignesh.alagappan@rheem.com</td><td>RheemConnectNocAlerts@Rheem.com</td><td>adeppa.l@acldigital.com;dasrao.poul@acldigital.com;garvish.raval@rheem.com;vignesh.alagappan@rheem.com;RheemConnectNocAlerts@Rheem.com</td>
+        </tr>
+        <tr class="changed">
+          <td>Changed</td><td>monitor_name</td><td>SMS_Test : [AWS_EC2] CPU utilization high {{host.name}}</td>
+          <td>276352915</td><td>276352915</td>
+          <td>shreyas.parikh.ctr@rheem.com;Bhoomesh.Patel.Ctr@Rheem.com;Harvinder.Chopra@Rheem.com</td><td>RheemConnectNocAlerts@Rheem.com</td><td>shreyas.parikh.ctr@rheem.com;Bhoomesh.Patel.Ctr@Rheem.com;Harvinder.Chopra@Rheem.com;RheemConnectNocAlerts@Rheem.com</td>
+          <td>shreyas.parikh.ctr@rheem.com;Bhoomesh.Patel.Ctr@Rheem.com;Harvinder.Chopra@Rheem.com</td><td>RheemConnectNocAlerts@Rheem.com</td><td>shreyas.parikh.ctr@rheem.com;Bhoomesh.Patel.Ctr@Rheem.com;Harvinder.Chopra@Rheem.com;RheemConnectNocAlerts@Rheem.com</td>
+        </tr>
+        <tr class="changed">
+          <td>Changed</td><td>monitor_name</td><td>SMS_Test : [Datadog] Infra host - Usage Increased</td>
+          <td>308647283</td><td>308647283</td>
+          <td>harvinder.chop.ctr@rheem.com</td><td>RheemConnectNocAlerts@Rheem.com</td><td>harvinder.chop.ctr@rheem.com;RheemConnectNocAlerts@Rheem.com</td>
+          <td>harvinder.chop.ctr@rheem.com</td><td>RheemConnectNocAlerts@Rheem.com</td><td>harvinder.chop.ctr@rheem.com;RheemConnectNocAlerts@Rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>Twilio | Cost increase on 160$ per/day.</td>
+          <td>157942222</td><td>157942222</td>
+          <td>garvish.raval@rheem.com;himanshi.shah.ctr@rheem.com;jonah.harkema@rheem.com;michael.bergstrom@rheem.com;RheemConnectNocAlerts@rheem.com;yash.rachakonda@rheem.com</td><td></td><td>garvish.raval@rheem.com;himanshi.shah.ctr@rheem.com;jonah.harkema@rheem.com;michael.bergstrom@rheem.com;RheemConnectNocAlerts@rheem.com;yash.rachakonda@rheem.com</td>
+          <td>garvish.raval@rheem.com;himanshi.shah.ctr@rheem.com;jonah.harkema@rheem.com;michael.bergstrom@rheem.com;RheemConnectNocAlerts@rheem.com;yash.rachakonda@rheem.com</td><td></td><td>garvish.raval@rheem.com;himanshi.shah.ctr@rheem.com;jonah.harkema@rheem.com;michael.bergstrom@rheem.com;RheemConnectNocAlerts@rheem.com;yash.rachakonda@rheem.com</td>
+        </tr>
+        <tr class="same">
+          <td>No change</td><td>monitor_name</td><td>EcoNet Setpoint Test — Failure Alert</td>
+          <td>316054120</td><td>316054120</td>
+          <td>jonah.harkema@rheem.com;RheemConnectNocAlerts@Rheem.com</td><td></td><td>jonah.harkema@rheem.com;RheemConnectNocAlerts@Rheem.com</td>
+          <td>jonah.harkema@rheem.com;RheemConnectNocAlerts@Rheem.com</td><td></td><td>jonah.harkema@rheem.com;RheemConnectNocAlerts@Rheem.com</td>
+        </tr></tbody></table></div></body></html>

@@ -1,0 +1,14 @@
+##########################################################
+## scripts
+aws_datadog_new_hosts_containers_events_html_report.py
+
+## Run the full hosts and containers report
+python .\aws_datadog_new_hosts_containers_events_html_report.py --from "2026-08-26 10:00:00" --to "2026-08-26 12:30:00" --timezone Asia/Kolkata --regions us-east-1 us-east-2 --event-query "*" --output "new_hosts_and_containers_report.html" --debug
+
+##Include recently stopped ECS containers
+python .\aws_datadog_new_hosts_containers_events_html_report.py --from "2026-08-26 10:00:00" --to "2026-08-26 12:30:00" --timezone Asia/Kolkata --regions us-east-1 us-east-2 --include-stopped-containers --event-query "*" --output "new_hosts_and_containers_report.html" --debug
+
+
+
+## Generate only the container report
+python .\aws_datadog_new_hosts_containers_events_html_report.py --last-hours 6 --regions us-east-1 us-east-2 --containers-only --include-stopped-containers --output "new_containers_report.html" --debug
